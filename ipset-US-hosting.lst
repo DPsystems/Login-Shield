@@ -6,6 +6,9 @@
 #
 # If a provider has a reliable abuse policy, they won't end up on this list
 ######
+# limestonenetworks - worldwide
+74.63.192.0/18
+
 # fl us fdcservers
 198.16.64.0/18
 
@@ -214,6 +217,7 @@
 162.248.52.0/22
 
 # US - amazon
+18.88.0.0/18
 3.0.0.0/9
 18.128.0.0/9
 34.192.0.0/10
