@@ -63,6 +63,8 @@
 2.0.0.0/8
 # 5 - ru,de,sa,kz,gb,li,tr,uae etc
 5.0.0.0/8
+# 8 - alicloud
+8.128.0.0/11
 # 14 - kr,cn,vn,hk
 14.0.0.0/8
 # 27 - kr,in,cn
